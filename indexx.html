@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lendi Institute - Department of CSE</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f2f5f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        header h2 {
+            color: white;
+            border: none;
+            margin: 8px 0;
+            padding: 0;
+        }
+
+        header p {
+            margin-bottom: 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #344e6c;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f0c674;
+        }
+
+        /* Main content */
+        main {
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 25px;
+            padding: 25px 35px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #d5dce5;
+        }
+
+        h2 {
+            color: #243b55;
+            border-bottom: 2px solid #d6e0ed;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #344e6c;
+            margin-top: 22px;
+        }
+
+        p {
+            text-align: left;
+        }
+
+        /* Image */
+        section img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 20px auto;
+        }
+
+        /* Lists */
+        ol, ul, dl {
+            text-align: left;
+            padding-left: 40px;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        dt {
+            font-weight: bold;
+            color: #243b55;
+        }
+
+        dd {
+            margin-bottom: 12px;
+        }
+
+        /* Timetable */
+        .table-container {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        caption {
+            font-weight: bold;
+            padding: 12px;
+            color: #243b55;
+        }
+
+        th, td {
+            border: 1px solid #b8c3d1;
+            padding: 12px;
+        }
+
+        th {
+            background-color: #344e6c;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #edf2f7;
+        }
+
+        /* Contact form */
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        input:not([type="radio"]):not([type="checkbox"]),
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #b8c3d1;
+            border-radius: 4px;
+            font-family: Arial, sans-serif;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 6px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+
+        button {
+            background-color: #243b55;
+            color: white;
+            padding: 11px 25px;
+            border: none;
+            border-radius: 4px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #496b91;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer p {
+            text-align: center;
+        }
+
+        footer a {
+            color: #f0c674;
+        }
+
+        /* Responsive navigation */
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <h2>Department of Computer Science and Engineering</h2>
+        <p>Knowledge | Innovation | Excellence</p>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <main>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
+            <h2>About Our Department</h2>
+
+            <p>
+                Welcome to the <b>Department of CSE</b>.
+                We provide <i>quality education</i> and
+                <u>technical knowledge</u> to students.
+            </p>
+
+            <p>
+                Our students learn <mark>modern technologies</mark>
+                and develop innovative solutions.
+            </p>
+
+            <p>
+                Water Formula: H<sub>2</sub>O
+                &nbsp;&nbsp; Mathematics: x<sup>2</sup>
+            </p>
+
+            <img src="college.jpg"
+                 alt="College campus"
+                 width="300">
+
+        </section>
+
+
+        <!-- COURSES SECTION -->
+        <section id="courses">
+
+            <h2>Courses and Laboratories</h2>
+
+            <h3>Steps to Join</h3>
+
+            <ol>
+                <li>Apply for admission</li>
+                <li>Attend counselling</li>
+                <li>Complete admission</li>
+            </ol>
+
+            <hr>
+
+            <h3>Available Laboratories</h3>
+
+            <ul>
+                <li>Programming Lab</li>
+
+                <li>Database Lab
+                    <ul>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </li>
+
+                <li>Computer Networks Lab</li>
+            </ul>
+
+            <hr>
+
+            <h3>Department Subjects</h3>
+
+            <dl>
+                <dt>DBMS</dt>
+                <dd>Database Management Systems</dd>
+
+                <dt>CN</dt>
+                <dd>Computer Networks</dd>
+
+                <dt>OS</dt>
+                <dd>Operating Systems</dd>
+            </dl>
+
+        </section>
+
+
+        <!-- TIMETABLE SECTION -->
+        <section id="timetable">
+
+            <h2>Department Timetable</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <caption>CSE Weekly Timetable</caption>
+
+                    <tr>
+                        <th>Day</th>
+                        <th>9 AM - 10 AM</th>
+                        <th>10 AM - 11 AM</th>
+                        <th>11 AM - 12 PM</th>
+                    </tr>
+
+                    <tr>
+                        <td>Monday</td>
+                        <td>DBMS</td>
+                        <td rowspan="2">Project Work</td>
+                        <td>CN</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tuesday</td>
+                        <td>Java</td>
+                        <td>OS</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wednesday</td>
+                        <td colspan="2">Seminar and Library</td>
+                        <td>Python</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
+            <h2>Contact / Enquiry Form</h2>
+
+            <form action="#" method="get">
+
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender:</label>
+
+                    <input type="radio"
+                           name="gender"
+                           value="Male"> Male
+
+                    <input type="radio"
+                           name="gender"
+                           value="Female"> Female
+                </div>
+
+                <div class="form-group">
+                    <label>Interests:</label>
+
+                    <input type="checkbox"
+                           name="interest"
+                           value="Coding"> Coding
+
+                    <input type="checkbox"
+                           name="interest"
+                           value="Sports"> Sports
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course:</label>
+
+                    <select id="course" name="course">
+                        <option value="">Choose a course</option>
+                        <option value="CSE">CSE</option>
+                        <option value="ECE">ECE</option>
+                        <option value="EEE">EEE</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message:</label>
+
+                    <textarea id="message"
+                              name="message"
+                              placeholder="Enter your message"></textarea>
+                </div>
+
+                <button type="submit">Send</button>
+                <button type="reset">Clear</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Copyright &copy; 2026 Lendi Institute of Engineering and Technology
+        </p>
+
+        <p>
+            Visit:
+            <a href="https://www.w3.org/" target="_blank">
+                W3C website
+            </a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
